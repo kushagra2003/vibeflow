@@ -1,7 +1,7 @@
 {
   "app": "VIBE FLOW",
   "version": 1,
-  "updatedAt": "2026-12-02T12:16:00.582Z",
+  "updatedAt": "2026-12-02T12:16:04.043Z",
   "songs": [
     {
       "file": "_Abhi Toh Party Shuru Hui Hai_ Full Video Song _ Khoobsurat _ Badshah _ Sonam Kapoor _ Aastha(MP3_160K).mp3",
@@ -3407,6 +3407,17 @@
           "generatedAt": 1794921074608
         },
         {
+          "id": "audio-280-1",
+          "t": 28,
+          "end": 36,
+          "endSource": "auto",
+          "lyric": "Energy section · 0:28",
+          "source": "auto",
+          "detector": "energy-peak",
+          "confidence": 0.55,
+          "generatedAt": 1796213760381
+        },
+        {
           "id": "auto-e7d75611-5646-43d6-8020-918e440d8c1a",
           "t": 55,
           "end": 63,
@@ -5063,6 +5074,17 @@
       "artist": "Unknown",
       "hooks": [
         {
+          "id": "audio-100-0",
+          "t": 10,
+          "end": 45.5,
+          "endSource": "auto",
+          "lyric": "Energy section · 0:10",
+          "source": "auto",
+          "detector": "energy-peak",
+          "confidence": 0.53,
+          "generatedAt": 1796213761595
+        },
+        {
           "id": "auto-584f2d46-a1d3-4efb-aa53-03bc345de442",
           "t": 12,
           "end": 41.5,
@@ -5073,6 +5095,17 @@
           "detector": "energy-peak",
           "confidence": 0.53,
           "generatedAt": 1794940500106
+        },
+        {
+          "id": "audio-260-1",
+          "t": 26,
+          "end": 45.5,
+          "endSource": "auto",
+          "lyric": "Energy section · 0:26",
+          "source": "auto",
+          "detector": "energy-peak",
+          "confidence": 0.53,
+          "generatedAt": 1796213761595
         },
         {
           "id": "auto-3beddf27-9937-4403-803b-54176897e6df",
